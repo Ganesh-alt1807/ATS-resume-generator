@@ -1,0 +1,38 @@
+﻿{
+  "hard_skills": [
+    "python",
+    "sql",
+    "statistics",
+    "machine learning",
+    "deep learning",
+    "natural language processing",
+    "nlp",
+    "cnn",
+    "a/b testing",
+    "ab testing",
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "fastapi",
+    "react"
+  ],
+  "tools": [
+    "excel",
+    "power bi",
+    "tableau",
+    "git",
+    "docker",
+    "aws",
+    "jira",
+    "postgresql",
+    "mysql"
+  ],
+  "soft_skills": [
+    "communication",
+    "leadership",
+    "collaboration",
+    "problem solving",
+    "stakeholder management",
+    "time management"
+  ]
+}
